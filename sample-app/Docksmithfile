@@ -1,0 +1,6 @@
+FROM demo-base:latest
+WORKDIR /workspace
+ENV APP_MESSAGE=hello-from-image
+COPY app/** /workspace/
+RUN echo "build-layer-ok" > /workspace/app/build-info.txt
+CMD ["/workspace/app/run-app.sh"]

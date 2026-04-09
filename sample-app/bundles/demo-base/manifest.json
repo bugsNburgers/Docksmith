@@ -1,0 +1,1 @@
+{"name":"demo-base","tag":"latest","digest":"sha256:2daf05ffc85f87cf0975ac981ef5b9bd39034e37447b00b60587804d2e143a71","created":"2026-01-01T00:00:00Z","config":{"Env":[],"Cmd":[],"WorkingDir":"/"},"layers":[{"digest":"sha256:9472d5470bc41469e5be9b8aa20b3278d73c5b1eaaea4dc09871f811f5a1b494","size":2600960,"createdBy":"offline-bundle"}]}
